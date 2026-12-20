@@ -12,7 +12,6 @@ I build web products end to end, and I use AI agents heavily to do it.
 |---|---|---|
 | [**Carousels Generator**](https://carousels-generator.com?ref=github_xavier_vincent) | Turns a topic, a link or notes into on-brand social media carousels, ready to edit and publish | TanStack Start, Cloudflare, Gemini |
 | [**Mailpulse**](https://mailpulse-io.lyten.agency?ref=github_xavier_vincent) | Tracks email opens and clicks, with a TypeScript SDK and an n8n node | Next.js, PostgreSQL, TypeScript |
-| **CTE** (launching soon) | Helps small businesses keep their compliance documents in order | TanStack Start, Cloudflare |
 
 ### Selected work
 
