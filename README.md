@@ -1,38 +1,46 @@
-# Hi 👋, I'm Xavier VINCENT</h1>
-<img src="https://komarev.com/ghpvc/?username=x-vincent&label=Profile%20views&color=0e75b6&style=flat" alt="x-vincent" />
+<img src="./assets/header.svg" alt="Xavier Vincent, full-stack developer in Montréal and co-founder of Lyten Agency" width="100%" />
 
-I'm a FullStack Developer, helping the <a href="https://www.wearegenial.com?ref=github_xavier_vincent">@Genial</a> team creating powerful AI agents.
-I'm the co-founder of <a href="https://www.lyten.agency/">@Lyten Agency</a>.
-I'm building <a href="https://carousels-generator.com/">@Carousels Generator</a> and <a href="https://mailpulse-io.lyten.agency/">@Mailpulse</a>.
-I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUniversity</a> in Montreal (Canada) and learned business, entrepreneurship, and finance.
+I build web products end to end, and I use AI agents heavily to do it.
 
-#### I worked on the following projects:
-- [Lyten Agency](https://www.lyten.agency?ref=github_xavier_vincent) - (October 2025 - Now)
-- [Picky](https://www.pickyshop.fr?ref=github_xavier_vincent) - (July 2024 - February 2026)
-- [Contest Game - Citroën x ZooParc de Beauval] - Confidential Link for now (May - June 2025)
-- [Infiniment Charentes](https://infiniment-charentes.com?ref=github_xavier_vincent) - (November - March 2024)
-- [Marianne France](https://marianne.france.fr?ref=github_xavier_vincent) - (November 2023)
-- [Services Fruités](https://www.services-fruites.com?ref=github_xavier_vincent) - (August 2023)
-- [But](https://www.but.fr?ref=github_xavier_vincent) - (Decembre 2022)
-- [D'Clic Habitat](https://dclic-habitat.com?ref=github_xavier_vincent) - (March 2024)
-- [Martinique Guide](https://guide.martinique.org?ref=github_xavier_vincent) - (September 2023)
-- [Zanmi](https://zanmi.ai?ref=github_xavier_vincent) - (January 2024)
-- [TourismeByCA](https://tourismebyca.fr?ref=github_xavier_vincent) - (December - January 2023)
-- [Studio Déco Réno](https://studiodecoreno.fr?ref=github_xavier_vincent) - (Octobre 2022)
-- and so on...
+- **Day job:** Software Developer at [AlayaCare](https://www.alayacare.com) in Montréal, working on scheduling for home care software with Vue.js and Python. I also build internal tools for other developers.
+- **Company:** co-founder and president of [Lyten Agency](https://www.lyten.agency?ref=github_xavier_vincent), where three technical founders ship AI and custom software for small businesses.
+- **Education:** Software Engineering Expert, master's level, from EPITECH (2026), and a Certificate in Management from McGill University (2025).
 
+### Products we build at Lyten
+
+| Product | What it does | Stack |
+|---|---|---|
+| [**Carousels Generator**](https://carousels-generator.com?ref=github_xavier_vincent) | Turns a topic, a link or notes into on-brand social media carousels, ready to edit and publish | TanStack Start, Cloudflare, Gemini |
+| [**Mailpulse**](https://mailpulse-io.lyten.agency?ref=github_xavier_vincent) | Tracks email opens and clicks, with a TypeScript SDK and an n8n node | Next.js, PostgreSQL, TypeScript |
+| **CTE** (launching soon) | Helps small businesses keep their compliance documents in order | TanStack Start, Cloudflare |
+
+### Selected work
+
+| Project | What it is | When |
+|---|---|---|
+| **Citroën × ZooParc de Beauval** | Contest game platform | 2025 |
+| [**Picky**](https://www.pickyshop.fr?ref=github_xavier_vincent) | Home delivery app I co-founded, in React Native and Flask | 2024 – 2026 |
+| [**Infiniment Charentes**](https://infiniment-charentes.com?ref=github_xavier_vincent) | AI search engine for the region's official tourism site | 2023 – 2024 |
+| [**Zanmi**](https://zanmi.ai?ref=github_xavier_vincent) | Personalized travel guide for central Martinique | 2024 |
+
+<details>
+<summary>More client projects</summary>
 <br>
 
-#### Connect with me :
-<p align="left">
-    <a href="https://twitter.com/xav_vincent" target="_blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="xav_vincent" height="30" width="40" />
-    </a>
-    <a href="https://linkedin.com/in/xavier-vincent33" target="_blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="xavier-vincent33" height="30" width="40" />
-    </a>
-</p>
+- [D'Clic Habitat](https://dclic-habitat.com?ref=github_xavier_vincent), building design firm (2024)
+- Marianne France (2023)
+- [Martinique Guide](https://guide.martinique.org?ref=github_xavier_vincent), trip planner for the island's tourism board (2023)
+- [Services Fruités](https://www.services-fruites.com?ref=github_xavier_vincent), fruit and vegetable business (2023)
+- [TourismeByCA](https://tourismebyca.fr?ref=github_xavier_vincent) (2022 – 2023)
+- [BUT](https://www.but.fr?ref=github_xavier_vincent) (2022)
+- [Studio Déco Réno](https://studiodecoreno.fr?ref=github_xavier_vincent) (2022)
 
-<br>
+</details>
 
-<img align="left" width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=x-vincent&theme=cobalt" alt="x-vincent">
+### Stack
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nodejs,python,flask,java,postgres,mysql,aws,cloudflare" alt="TypeScript, React, Next.js, Vue.js, Node.js, Python, Flask, Java, PostgreSQL, MySQL, AWS, Cloudflare" />
+
+### Get in touch
+
+[LinkedIn](https://linkedin.com/in/xavier-vincent33) · [X](https://twitter.com/xav_vincent) · [Lyten Agency](https://www.lyten.agency?ref=github_xavier_vincent)
