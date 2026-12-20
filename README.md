@@ -23,9 +23,6 @@ I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUn
 
 <br>
 
-<img src="https://github-profile-trophy-fork-two.vercel.app/?username=x-vincent&theme=tokyonight" alt="x-vincent" />
-
-
 #### Connect with me :
 <p align="left">
     <a href="https://twitter.com/xav_vincent" target="_blank">
