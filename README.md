@@ -8,7 +8,7 @@ I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUn
 
 #### I worked on the following projects:
 - [Lyten Agency](https://www.lyten.agency?ref=github_xavier_vincent) - (October 2025 - Now)
-- [Picky](https://www.pickyshop.fr?ref=github_xavier_vincent) - (July 2024 - Now)
+- [Picky](https://www.pickyshop.fr?ref=github_xavier_vincent) - (July 2024 - February 2026)
 - [Contest Game - Citroën x ZooParc de Beauval] - Confidential Link for now (May - June 2025)
 - [Infiniment Charentes](https://infiniment-charentes.com?ref=github_xavier_vincent) - (November - March 2024)
 - [Marianne France](https://marianne.france.fr?ref=github_xavier_vincent) - (November 2023)
