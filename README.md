@@ -1,10 +1,10 @@
 # Hi 👋, I'm Xavier VINCENT</h1>
 <img src="https://komarev.com/ghpvc/?username=x-vincent&label=Profile%20views&color=0e75b6&style=flat" alt="x-vincent" />
 
-I'm a Freelance FullStack Developer, helping the <a href="https://www.wearegenial.com?ref=github_xavier_vincent">@Genial</a> team creating powerful AI agents.
-I'm the co-founder of <a href="https://www.lyten.agency/">@Lyten Agency</a> and <a href="https://www.pickyshop.fr?ref=github_xavier_vincent">@Picky</a>.
+I'm a FullStack Developer, helping the <a href="https://www.wearegenial.com?ref=github_xavier_vincent">@Genial</a> team creating powerful AI agents.
+I'm the co-founder of <a href="https://www.lyten.agency/">@Lyten Agency</a>.
 I'm building <a href="https://carousels-generator.com/">@Carousels Generator</a> and <a href="https://mailpulse-io.lyten.agency/">@Mailpulse</a>.
-I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUniversity</a> in Montreal (Canada) and learned business, entrepreneurship, and finance. I'm also a 5th year IT student at <a href="https://www.epitech.eu?ref=github_xavier_vincent">@EPITECH</a> Bordeaux.
+I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUniversity</a> in Montreal (Canada) and learned business, entrepreneurship, and finance.
 
 #### I worked on the following projects:
 - [Lyten Agency](https://www.lyten.agency?ref=github_xavier_vincent) - (October 2025 - Now)
@@ -30,22 +30,6 @@ I studied at <a href="https://www.mcgill.ca?ref=github_xavier_vincent">@McGillUn
     </a>
     <a href="https://linkedin.com/in/xavier-vincent33" target="_blank">
         <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="xavier-vincent33" height="30" width="40" />
-    </a>
-    <a href="https://instagram.com/xav_vincent" target="_blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="xav_vincent" height="30" width="40" />
-    </a>
-</p>
-
-#### I'm working with:
-<p align="left">
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React Logo" width="40" height="40"/>
-    </a>
-    <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://www.synergysparq.com/wp-content/uploads/2024/09/next-js-logo-small.png" alt="Next JS Logo" width="40" height="40"/>
-    </a>
-    <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python Logo" width="40" height="40"/>
     </a>
 </p>
 
